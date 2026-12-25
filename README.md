@@ -17,7 +17,7 @@ This repository contains the complete analysis scripts spanning four cross-speci
 
 ## Processed Data Deposition
 
-Non-sensitive processed count matrices, result tables, Cytoscape networks, and AlphaFold 3 atomic structures (`.cif`) are deposited in Zenodo (`[DOI: to be updated upon Zenodo draft publication]`).
+Non-sensitive processed count matrices, result tables, Cytoscape networks, and AlphaFold 3 atomic structures (`.cif`) are deposited in Zenodo (`[(https://doi.org/10.5281/zenodo.25620525)]`).
 
 ## Citation & Prior Clinical Study
 
