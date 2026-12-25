@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this analysis code, please cite the accompanying manuscript."
+title: "ZC4H2 c.352C>T (p.Gln118*) Multi-Omics and Structural Analysis Pipeline"
+type: software
+license: MIT
+authors:
+  - name: "ZC4H2 Research Group (Shanghai Children's Hospital, SJTU School of Medicine)"
+keywords:
+  - ZC4H2
+  - Wieacker-Wolff syndrome
+  - RNF220
+  - snRNA-seq
+  - alternative splicing
+  - AlphaFold 3
